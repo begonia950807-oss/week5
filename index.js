@@ -12,7 +12,7 @@ export default function App() {
         Alert.alert('Permrrission Denied ><', 'You need to give permission to access the media library to select an image!');
         return;
       }
-
+ 
       try {
         let result = await ImagePicker.launchImageLibraryAsync({
           mediaTypes: ['Images'],
